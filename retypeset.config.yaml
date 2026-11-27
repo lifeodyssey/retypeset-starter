@@ -1,0 +1,45 @@
+# Override any subset; the rest fall back to defaults shipped with the theme.
+# Full schema: https://github.com/lifeodyssey/retypeset-odyssey/blob/master/default-config.yaml
+
+site:
+  title: Retypeset Odyssey
+  subtitle:
+    en: A typography-first trilingual Astro blog theme
+    zh: 以排印为先的三语 Astro 博客主题
+    ja: タイポグラフィ重視の多言語 Astro ブログテーマ
+  description: Minimal starter and live demo for Retypeset Odyssey — a typography-first Astro blog theme with trilingual i18n, MDX, KaTeX, Mermaid, and Pagefind search.
+  i18nTitle: false
+  author: Retypeset Odyssey
+  url: https://retypeset-starter.pages.dev
+
+global:
+  locale: en               # Default language: en | zh | ja | ...
+  moreLocales: [ja, zh]    # Additional languages (cycles en → ja → zh → en)
+  fontStyle: sans
+  dateFormat: YYYY-MM-DD
+  toc: true
+  katex: true
+
+footer:
+  links:
+    - name: RSS
+      url: /atom.xml
+    - name: GitHub
+      url: https://github.com/lifeodyssey/retypeset-odyssey
+  startYear: 2026
+
+collections:
+  posts:
+    enabled: true
+  notes:
+    enabled: true
+    intro:
+      en: Short technical notes and quick configuration references.
+      zh: 简短的技术笔记与常用配置速查。
+      ja: 短い技術メモと設定のリファレンス。
+  journals:
+    enabled: true
+    intro:
+      en: Brief release notes and writing logs.
+      zh: 简短的更新记录与写作随笔。
+      ja: 短い更新記録とメモ。
