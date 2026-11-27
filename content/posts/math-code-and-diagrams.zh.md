@@ -6,7 +6,7 @@ tags:
   - Mermaid
   - 代码
   - MDX
-  - CI/CD
+  - DevOps
 categories:
   - 示例
 slug: math-code-and-diagrams
@@ -56,7 +56,7 @@ flowchart TD
     H --> I
 ```
 
-文章标签中还包含了带斜杠的 `CI/CD`，用于演示主题对特殊字符标签路径的安全编码支持：
+你还可以用水平流程图清晰呈现从代码提交到静态边缘发布的多阶段部署流水线：
 
 ```mermaid
 flowchart LR

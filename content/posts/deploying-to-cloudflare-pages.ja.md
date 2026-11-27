@@ -4,7 +4,7 @@ published: 2026-05-20
 tags:
   - Astro
   - Cloudflare Pages
-  - CI/CD
+  - DevOps
   - SEO
   - Mermaid
 categories:

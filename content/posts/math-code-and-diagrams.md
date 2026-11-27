@@ -8,7 +8,7 @@ tags:
   - Mermaid
   - MDX
   - Markdown
-  - CI/CD
+  - DevOps
 categories:
   - Showcase
 slug: math-code-and-diagrams
@@ -60,7 +60,7 @@ flowchart TD
     H --> I
 ```
 
-Every diagram adapts cleanly to the reading column width and pairs naturally with explanatory prose. You can also visualize multi-stage deployment pipelines — notice the `CI/CD` tag on this post, which exercises slash-safe URL encoding in tag routes:
+Every diagram adapts cleanly to the reading column width and pairs naturally with explanatory prose. You can also visualize multi-stage deployment pipelines from commit to global edge delivery:
 
 ```mermaid
 flowchart LR

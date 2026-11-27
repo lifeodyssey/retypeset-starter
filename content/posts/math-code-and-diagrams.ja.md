@@ -6,7 +6,7 @@ tags:
   - Mermaid
   - コード
   - MDX
-  - CI/CD
+  - DevOps
 categories:
   - ショーケース
 slug: math-code-and-diagrams
@@ -56,7 +56,7 @@ flowchart TD
     H --> I
 ```
 
-また、この記事の `CI/CD` タグのようにスラッシュを含むタグ名も安全に URL エンコードされます。
+コミットからエッジ配信までのマルチステージデプロイパイプラインも簡潔に可視化できます。
 
 ```mermaid
 flowchart LR
