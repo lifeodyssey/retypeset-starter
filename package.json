@@ -10,10 +10,11 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check:a11y": "node scripts/check-a11y.mjs"
   },
   "dependencies": {
     "astro": "^7.3.7",
-    "retypeset-odyssey": "^0.1.25"
+    "retypeset-odyssey": "^0.2.0"
   }
 }
