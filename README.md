@@ -29,6 +29,9 @@ retypeset-starter/
 │   ├── notes/                # Short notes (optional)
 │   ├── journals/             # Journal entries (optional)
 │   └── about/                # Localized About pages (about-{en,zh,ja}.md)
+├── public/
+│   ├── _headers              # Cloudflare Pages cache, CORS, and Speed Brain headers
+│   └── speculation-rules.json # Empty ruleset overriding Cloudflare Speed Brain
 ├── package.json              # Only astro + retypeset-odyssey
 └── .npmrc                    # pnpm hoist rules for UnoCSS & CanvasKit
 ```
@@ -88,7 +91,9 @@ toc: true
 - **Build output directory**: `dist`
 - **Environment variable**: `NODE_VERSION=22`
 
-Netlify, Vercel, and GitHub Pages also work with standard Astro static output (`dist/`).
+`public/_headers` and `public/speculation-rules.json` are copied into `dist/` automatically to enable 1-year immutable CDN caching for hashed assets and disable Cloudflare Speed Brain.
+
+Netlify, Vercel, and GitHub Pages also work with standard Astro static output (`dist/`). On non-Cloudflare hosts, you can ignore or remove `public/_headers` (or adapt the caching rules to your platform's header configuration).
 
 ## License
 

@@ -13,7 +13,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^7.3.7",
-    "retypeset-odyssey": "^0.1.25"
+    "astro": "^7.5.2",
+    "retypeset-odyssey": "^0.3.0"
   }
 }
