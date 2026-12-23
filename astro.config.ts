@@ -11,5 +11,8 @@ import retypeset from 'retypeset-odyssey/integration'
 
 export default defineConfig({
   site: 'https://retypeset-starter.pages.dev',
+  // Cloudflare rejects uncached speculative requests with 503. Fetch pages
+  // when readers navigate instead of prefetching every visible link.
+  prefetch: false,
   integrations: [retypeset()],
 })
